@@ -65,6 +65,8 @@
   .reg_div321{
     width:500px;
     height: 80vh;
+    background-image: url(https://partners.sello.uz/_nuxt/img/Background%20pattern%20decorative.4a8dc2e.svg);
+    background-size: cover;
     flex-direction: column;
     display: inline-flex;
     align-items: center;
